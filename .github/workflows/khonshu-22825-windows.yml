@@ -12,13 +12,26 @@ concurrency:
   group: khonshu-v22825-standalone
   cancel-in-progress: false
 
+env:
+  SOURCE_URL: https://github.com/Sonofargus666/Virtual-Khonshu/releases/download/v2.28.25-beta/Virtual_Khonshu_2_28_25_Homecoming_Moon_Test.zip
+
 jobs:
-  build:
+  wait-for-source:
     if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'v2.28.25-beta'
+    runs-on: ubuntu-latest
+    timeout-minutes: 105
+    steps:
+      - name: Wait for the published release's source ZIP
+        run: |
+          curl --head --location --fail --silent --show-error --output /dev/null \
+            --connect-timeout 10 --max-time 30 --retry 100 --retry-delay 60 \
+            --retry-all-errors --retry-max-time 6000 "$SOURCE_URL"
+
+  build:
+    needs: wait-for-source
     runs-on: windows-2022
     timeout-minutes: 25
     env:
-      SOURCE_URL: https://github.com/Sonofargus666/Virtual-Khonshu/releases/download/v2.28.25-beta/Virtual_Khonshu_2_28_25_Homecoming_Moon_Test.zip
       SOURCE_SHA256: 74d7828ed4405a3f63ad08ef9f4712dabe6651d83ac6acf2622aeada8d593c7d
     steps:
       - uses: actions/setup-python@v5
@@ -30,7 +43,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $zip = Join-Path $env:RUNNER_TEMP 'khonshu-source.zip'
-          Invoke-WebRequest -Uri $env:SOURCE_URL -OutFile $zip
+          Invoke-WebRequest -Uri $env:SOURCE_URL -OutFile $zip -MaximumRetryCount 3 -RetryIntervalSec 10
           if ((Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant() -ne $env:SOURCE_SHA256) { throw 'Approved source hash mismatch.' }
           Expand-Archive -LiteralPath $zip -DestinationPath (Join-Path $env:RUNNER_TEMP 'khonshu-src')
       - name: Build and test frozen Windows application
@@ -98,4 +111,25 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload v2.28.25-beta deliverable/Virtual_Khonshu_2_28_25_Standalone_Windows_x64.zip deliverable/SHA256.txt --repo Sonofargus666/Virtual-Khonshu
+          set -euo pipefail
+          tag=v2.28.25-beta
+          package=Virtual_Khonshu_2_28_25_Standalone_Windows_x64.zip
+          uploaded=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$tag" --jq '.assets[] | select(.state == "uploaded") | .name')
+          missing=()
+          if grep -Fxq "$package" <<< "$uploaded"; then
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$package" --dir "$RUNNER_TEMP"
+            (cd "$RUNNER_TEMP" && sha256sum "$package") > deliverable/SHA256.txt
+          else
+            missing+=("deliverable/$package")
+          fi
+          if grep -Fxq SHA256.txt <<< "$uploaded"; then
+            gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern SHA256.txt --dir "$RUNNER_TEMP"
+            diff --strip-trailing-cr "$RUNNER_TEMP/SHA256.txt" deliverable/SHA256.txt
+          else
+            missing+=(deliverable/SHA256.txt)
+          fi
+          if (( ${#missing[@]} )); then
+            gh release upload "$tag" --repo "$GITHUB_REPOSITORY" "${missing[@]}"
+          else
+            echo 'Verified the existing release archive and SHA256.txt.'
+          fi
