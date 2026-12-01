@@ -1,0 +1,8 @@
+2026-11-25 | Linux/Xvfb
+python -m unittest discover -q: Ran 284 tests in 8.020s — OK.
+Real Tk subprocess smoke: PASS (show, Writing, Frustration, Resting, Finish, settings scale/opacity, return to normal, hide, quit; no reported callback error).
+83 pre-existing image/audio assets compared byte-for-byte with v2.28.12 source archive: 83/83 unchanged.
+9 approved original GIFs + 9 aligned GIFs compared byte-for-byte to approved review package: 18/18 unchanged.
+Approved vertical staff strike GIF: byte-identical.
+No new image generation.
+Pygame GUI, Windows native transparency/audio and standalone build NOT validated here; Pygame unavailable.

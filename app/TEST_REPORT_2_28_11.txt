@@ -1,0 +1,38 @@
+.............................................................................................................................................................................................................................................../mnt/data/Virtual_Khonshu_2_28_11/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpnac032zu/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpubdnpxl7/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp8nnsx7qo/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp7nje91vh/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpt89p76_m/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpsetkpdaz/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+........
+----------------------------------------------------------------------
+Ran 262 tests in 7.228s
+
+OK
+Khonshu settings source: bundled seed
+Khonshu settings source: current

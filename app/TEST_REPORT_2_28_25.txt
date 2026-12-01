@@ -1,0 +1,44 @@
+Virtual Khonshu 2.28.25 — Homecoming Moon
+35/35 hedefli test başarılı.
+368 test, 367 başarılı, 1 atlandı (Pygame kurulu değil).
+Linux/Xvfb; gerçek Windows masaüstü testi ve standalone derleme yapılmadı.
+................................................................................................................................................................................................................................................s......................................................................................................../tmp/kh25/Virtual_Khonshu_2_28_24/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp_xyjr6xa/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpigtdskjs/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp1sg6w3nb/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpc750di_6/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpyb08nudj/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmprhk1_3fj/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+........
+----------------------------------------------------------------------
+Ran 368 tests in 9.119s
+
+OK (skipped=1)
+Khonshu settings source: bundled seed
+Khonshu settings source: current

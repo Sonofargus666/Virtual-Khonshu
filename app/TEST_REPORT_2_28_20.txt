@@ -1,0 +1,318 @@
+2.28.20 Divine Respite test report
+Base: Virtual_Khonshu_2_28_19_Calendar_Picker_Test.zip
+Base SHA256: 3bf32e23fea41833c29dc109da823e43671649dc72730288327be0321a8247f2
+Approved GIFs are byte-identical to provided Rev04 assets. Prior art locks unchanged.
+New suite: 333 tests, 322 passed, 1 skipped, 7 failures, 3 errors.
+Baseline: 327 tests, 315 passed, 1 skipped, 8 failures, 3 errors.
+Remaining failures/errors are the exact same named tests as baseline. Startup mock probe repaired (calendar Surface.set_at and expected frame count); actual GUI not tested. Pygame unavailable, pip install unavailable. Windows standalone not built. No live save packaged.
+
+NEW SUITE OUTPUT:
+..................................................................................................................................................................FFF..................................FF.......................................s...................................E.............E..E................/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpi_ctplf5/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpmtvdp5ml/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpuwn9o91d/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmphopxfo_w/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpbaqp41ml/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpw38ok452/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+F......F
+======================================================================
+ERROR: test_inline_title_order_and_no_horizontal_scroll (test_2281_duties.DutiesRowTests.test_inline_title_order_and_no_horizontal_scroll)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2281_duties.py", line 15, in test_inline_title_order_and_no_horizontal_scroll
+    p.show_tasks();p.pump();w=p.windows['tasks']
+    ~~~~~~~~~~~~^^
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/khonshu_windows.py", line 219, in show_tasks
+    simpledialog = messagebox = self.theme
+                                ^^^^^^^^^^
+AttributeError: 'CompanionWindows' object has no attribute 'theme'
+
+======================================================================
+ERROR: test_popup_can_finish_and_skip (test_2283_animations.ApprovedAnimations.test_popup_can_finish_and_skip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2283_animations.py", line 23, in test_popup_can_finish_and_skip
+    root=tk.Tk();root.withdraw()
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2462, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: couldn't connect to display ":0"
+
+======================================================================
+ERROR: test_live_wallet (test_2284_wallet.WalletTests.test_live_wallet)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2284_wallet.py", line 14, in test_live_wallet
+    root=tk.Tk()
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2462, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_all_panels_themed_and_visible (test_2265_navigation_theme.PanelTests.test_all_panels_themed_and_visible)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_dialog_cancel (test_2265_navigation_theme.PanelTests.test_dialog_cancel)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_task_controls_and_themed_interval_dialog (test_2265_navigation_theme.PanelTests.test_task_controls_and_themed_interval_dialog)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_all_tabs_have_visible_content (test_227_theatre.SettingsTests.test_all_tabs_have_visible_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_227_theatre.py", line 43, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_settings_changes_are_saved_and_sent (test_227_theatre.SettingsTests.test_settings_changes_are_saved_and_sent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_227_theatre.py", line 43, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_real_tk_child_receives_task_and_returns_pending_on_switch (test_2289_hotfix.TkPetIntegration.test_real_tk_child_receives_task_and_returns_pending_on_switch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2289_hotfix.py", line 81, in test_real_tk_child_receives_task_and_returns_pending_on_switch
+    wait_kind('ready');main_visible.clear();commands.put('show')
+    ~~~~~~~~~^^^^^^^^^
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_2289_hotfix.py", line 77, in wait_kind
+    if event[0]=='error': self.fail(event[1])
+                          ~~~~~~~~~^^^^^^^^^^
+AssertionError: TclError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_complete_buy_restore_and_no_duplicate (test_228_treasury.TreasuryUI.test_complete_buy_restore_and_no_duplicate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/Virtual_Khonshu_2_28_19/test_228_treasury.py", line 44, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+----------------------------------------------------------------------
+Ran 333 tests in 4.013s
+
+FAILED (failures=7, errors=3, skipped=1)
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+
+BASELINE OUTPUT:
+..................................................................................................................................................................FFF..................................FF................................F......s...................................E.......E..E................/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp1ugw1_ua/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp7p24ktlr/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpcrflx9yv/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp2l56i34f/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp1l0n2bhe/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp86g8xdbo/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+F......F
+======================================================================
+ERROR: test_inline_title_order_and_no_horizontal_scroll (test_2281_duties.DutiesRowTests.test_inline_title_order_and_no_horizontal_scroll)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2281_duties.py", line 15, in test_inline_title_order_and_no_horizontal_scroll
+    p.show_tasks();p.pump();w=p.windows['tasks']
+    ~~~~~~~~~~~~^^
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/khonshu_windows.py", line 219, in show_tasks
+    simpledialog = messagebox = self.theme
+                                ^^^^^^^^^^
+AttributeError: 'CompanionWindows' object has no attribute 'theme'
+
+======================================================================
+ERROR: test_popup_can_finish_and_skip (test_2283_animations.ApprovedAnimations.test_popup_can_finish_and_skip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2283_animations.py", line 23, in test_popup_can_finish_and_skip
+    root=tk.Tk();root.withdraw()
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2462, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: couldn't connect to display ":0"
+
+======================================================================
+ERROR: test_live_wallet (test_2284_wallet.WalletTests.test_live_wallet)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2284_wallet.py", line 14, in test_live_wallet
+    root=tk.Tk()
+  File "/usr/lib/python3.13/tkinter/__init__.py", line 2462, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_all_panels_themed_and_visible (test_2265_navigation_theme.PanelTests.test_all_panels_themed_and_visible)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_dialog_cancel (test_2265_navigation_theme.PanelTests.test_dialog_cancel)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_task_controls_and_themed_interval_dialog (test_2265_navigation_theme.PanelTests.test_task_controls_and_themed_interval_dialog)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2265_navigation_theme.py", line 39, in setUp
+    self.fail(self.panels.error)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+AssertionError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_all_tabs_have_visible_content (test_227_theatre.SettingsTests.test_all_tabs_have_visible_content)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_227_theatre.py", line 43, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_settings_changes_are_saved_and_sent (test_227_theatre.SettingsTests.test_settings_changes_are_saved_and_sent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_227_theatre.py", line 43, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_main_and_focus_first_frames_control_flow (test_22814_startup.StartupTests.test_main_and_focus_first_frames_control_flow)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_22814_startup.py", line 11, in test_main_and_focus_first_frames_control_flow
+    self.assertEqual(r.returncode,0,r.stdout+r.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Khonshu settings source: bundled seed
+Audio unavailable: Optional audio disabled for startup check / safe mode
+[Virtual Khonshu 2.28.19] Thebes Protocol / Moon Shade / temple background locked
+KHONSHU_FIRST_FRAME_OK
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/startup_control_flow_probe.py", line 66, in <module>
+    app.main(startup_check=True)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/virtual_khonshu_v225.py", line 2025, in main
+    duties.draw(screen,small_font,tiny_font,safe_render)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/khonshu_inline_duties.py", line 323, in draw
+    draw_moon(pg,screen,b.x+31,b.y+9,phase(d),5)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/khonshu_lunar_calendar.py", line 55, in draw_moon
+    surface.set_at((cx+x,cy+y),light)
+    ^^^^^^^^^^^^^^
+AttributeError: 'Surface' object has no attribute 'set_at'
+
+
+======================================================================
+FAIL: test_real_tk_child_receives_task_and_returns_pending_on_switch (test_2289_hotfix.TkPetIntegration.test_real_tk_child_receives_task_and_returns_pending_on_switch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2289_hotfix.py", line 81, in test_real_tk_child_receives_task_and_returns_pending_on_switch
+    wait_kind('ready');main_visible.clear();commands.put('show')
+    ~~~~~~~~~^^^^^^^^^
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_2289_hotfix.py", line 77, in wait_kind
+    if event[0]=='error': self.fail(event[1])
+                          ~~~~~~~~~^^^^^^^^^^
+AssertionError: TclError: couldn't connect to display ":0"
+
+======================================================================
+FAIL: test_complete_buy_restore_and_no_duplicate (test_228_treasury.TreasuryUI.test_complete_buy_restore_and_no_duplicate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/khonshu20/base/Virtual_Khonshu_2_28_19/test_228_treasury.py", line 44, in setUp
+    self.assertIsNotNone(self.p.root,self.p.error)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: unexpectedly None : couldn't connect to display ":0"
+
+----------------------------------------------------------------------
+Ran 327 tests in 3.556s
+
+FAILED (failures=8, errors=3, skipped=1)
+Khonshu settings source: bundled seed
+Khonshu settings source: current

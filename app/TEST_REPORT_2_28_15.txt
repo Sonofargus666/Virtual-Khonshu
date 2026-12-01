@@ -1,0 +1,2 @@
+293 tests collected; 292 passed; 1 skipped (real pygame missing).
+Depth-aware control-flow simulation: old version fails at Settings (F3) with the exact reported ValueError; new version renders eight frames including Focus and exercises 242 paletted scale calls. Real Windows SDL rendering remains unverified.

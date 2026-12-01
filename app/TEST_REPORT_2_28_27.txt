@@ -1,0 +1,5 @@
+2.28.27 source regression: 391 tests, 390 passed, 1 skipped, 0 failures.
+Platform: Linux container with Xvfb; no pygame installation for real Pygame test. Simulated main startup and Tk tests ran. Real Windows task manager, native Pygame rendering and standalone build not tested.
+Existing 118 art/asset files compared byte-for-byte against the 2.28.26 source ZIP: unchanged. 108 new wardrobe masks are separate assets, not replacements.
+Wardrobe tests: original image unchanged, alpha preserved, pixels outside mask unchanged for each frame and all five cloak palettes; orientation and unequip return tested. Visual correctness of all individual mask boundaries remains beta.
+Go Windows x64 source launcher cross-compiled; PE version resource CompanyName=Argus and icon group verified. Standalone PyInstaller version configuration added, not built locally. Source ZIP contains no live save, temporary save, or logs; seed counters and memory empty.

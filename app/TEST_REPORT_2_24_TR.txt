@@ -1,0 +1,22 @@
+Virtual Khonshu 2.24 - The God Has Moods
+
+AUTOMATED TESTS: 95 / 95 PASSED
+Command (from installation folder): python -m unittest discover -p "test_*.py"
+
+Verified:
+- Python sources parse and compile.
+- 12-turn conversation history and bounded recap unchanged.
+- User-approved locked PNG assets match the SHA-256 manifest.
+- Accepted-offer / poem follow-up and offline creative fallback.
+- Offer-only instruction vs. full creative request.
+- Temporary no-save memory does not go into pinned notes.
+- Fictional son follow-up and persona override controls.
+- Dynamic mood priority, transient APPROVING and compassionate WATCHING.
+- App 2.24 version, launch script and per-version state reset.
+- Notification and visual compatibility regression tests.
+
+NOT verified here:
+- Live Ollama qwen2.5:3b response tone/speed on user's Windows PC.
+- Actual Pygame GUI and Windows floating-pet windows.
+
+All user-approved artwork preserved byte-for-byte.

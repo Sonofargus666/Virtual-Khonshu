@@ -1,0 +1,1 @@
+Linux xvfb: unittest discover: 417 tests, 416 passed, 1 skipped (Pygame). 12 AI setup tests passed (mocked network and process). Windows launcher cross-built; single EXE Windows PyInstaller, actual Ollama download/inference and process-tree shutdown not tested. Art/audio manifest entries identical: 220

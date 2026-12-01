@@ -1,0 +1,40 @@
+................................................................................................................................................................................................................................................s................................................................................................./tmp/kh24/Virtual_Khonshu_2_28_23/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmprxr85nmr/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmplfvwr1en/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpp7nm8lbv/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpd8pn_oad/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpay366r4t/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp9p_v8w43/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+........
+----------------------------------------------------------------------
+Ran 361 tests in 9.034s
+
+OK (skipped=1)
+Khonshu settings source: bundled seed
+Khonshu settings source: current

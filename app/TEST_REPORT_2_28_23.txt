@@ -1,0 +1,73 @@
+test_full_area_and_speed (test_22823_desktop_roam.DesktopRoamTests.test_full_area_and_speed) ... ok
+test_mirror_both_break_actors_all_frames (test_22823_desktop_roam.DesktopRoamTests.test_mirror_both_break_actors_all_frames) ... ok
+test_render_wiring (test_22823_desktop_roam.DesktopRoamTests.test_render_wiring) ... ok
+test_tiny_work_area (test_22823_desktop_roam.DesktopRoamTests.test_tiny_work_area) ... ok
+test_vertical_only_and_stop (test_22823_desktop_roam.DesktopRoamTests.test_vertical_only_and_stop) ... ok
+test_all_locked_assets (test_22820_rest.RestTests.test_all_locked_assets) ... ok
+test_alternation_and_no_work_rest (test_22820_rest.RestTests.test_alternation_and_no_work_rest) ... ok
+test_display_sizes (test_22820_rest.RestTests.test_display_sizes) ... ok
+test_exact_approved_assets (test_22820_rest.RestTests.test_exact_approved_assets) ... ok
+test_forward_timing_and_hold (test_22820_rest.RestTests.test_forward_timing_and_hold) ... ok
+test_pause_freezes_rest_and_skip (test_22820_rest.RestTests.test_pause_freezes_rest_and_skip) ... ok
+test_blocked (test_22821_afk.PatrolTests.test_blocked) ... ok
+test_bounds (test_22821_afk.PatrolTests.test_bounds) ... ok
+test_cooldown_and_no_repetition (test_22821_afk.PatrolTests.test_cooldown_and_no_repetition) ... ok
+test_input_stops (test_22821_afk.PatrolTests.test_input_stops) ... ok
+test_moves_without_jump (test_22821_afk.PatrolTests.test_moves_without_jump) ... ok
+test_quiet (test_22821_afk.PatrolTests.test_quiet) ... ok
+test_threshold (test_22821_afk.PatrolTests.test_threshold) ... ok
+test_unsupported_idle_source (test_22821_afk.PatrolTests.test_unsupported_idle_source) ... ok
+test_waits_for_idle (test_22821_afk.PatrolTests.test_waits_for_idle) ... ok
+test_wiring (test_22821_afk.PatrolTests.test_wiring) ... ok
+test_early_dismiss_fades_and_hides (test_22822_stable_afk.OverlayTests.test_early_dismiss_fades_and_hides) ... ok
+test_move_both_directions_no_text_rebuild (test_22822_stable_afk.OverlayTests.test_move_both_directions_no_text_rebuild) ... ok
+test_fade_timing (test_22822_stable_afk.StableAfkTests.test_fade_timing) ... ok
+test_fixed_offset_and_screen_edges (test_22822_stable_afk.StableAfkTests.test_fixed_offset_and_screen_edges) ... ok
+test_wiring (test_22822_stable_afk.StableAfkTests.test_wiring) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.522s
+
+OK
+
+Full regression:
+................................................................................................................................................................................................................................................s........................................................................................./tmp/kh23/Virtual_Khonshu_2_28_22/test_2287_currency.py:14: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  self.assertGreater(max(icon.getchannel('A').getdata()),200)
+...............Khonshu settings source: bundled seed
+Khonshu save deferred: OneDrive locked
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp2lun2sv4/Virtual_Khonshu_2_20/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpgj6rld79/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmp20mfvmf6/Virtual_Khonshu_2_25/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmphs5bgtam/Virtual_Khonshu_2_26/khonshu_state.json
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmpk6hy3wjp/Virtual_Khonshu_2_26_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+Khonshu settings source: migrated from /tmp/tmprcd7b55h/Virtual_Khonshu_2_25_1/khonshu_state.json
+Khonshu settings source: bundled seed
+Khonshu settings source: current
+Khonshu settings source: bundled seed
+Khonshu settings source: bundled seed
+........
+----------------------------------------------------------------------
+Ran 353 tests in 8.723s
+
+OK (skipped=1)
+Khonshu settings source: bundled seed
+Khonshu settings source: current

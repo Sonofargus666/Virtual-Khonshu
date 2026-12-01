@@ -1,0 +1,17 @@
+{
+  "app_version": "2.28.30",
+  "devotion": 0,
+  "discipline": 0,
+  "annoyance": 0,
+  "prayers": 0,
+  "judgments": 0,
+  "notifications": 0,
+  "coffee_breaks": 0,
+  "choices": 0,
+  "chats": 0,
+  "blessings": 0,
+  "chat_history": [],
+  "chat_summary": [],
+  "memory_notes": [],
+  "pet_divine_temper": "unfiltered"
+}

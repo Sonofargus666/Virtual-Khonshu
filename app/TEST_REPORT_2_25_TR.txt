@@ -1,0 +1,9 @@
+Virtual Khonshu 2.25 — The Mortal Interface
+
+111/111 automated Python tests passed.
+
+Covered: editor caret, inserting/deleting in middle, Home/End, selected-all replacement; chat archive sanitation and bounded storage; migration of 2.24 counters and notes; 12-turn ephemeral AI memory separate from persistent local transcript; Plain/Mythic English model guidance; Moon Shade scaling/transparency source and asset hash locks; prior 2.24 functionality tests.
+
+NOT VERIFIED: real Windows Tk/Pygame rendering, Windows opacity handling, live Ollama output and performance.
+
+Approved art assets verified byte-for-byte.

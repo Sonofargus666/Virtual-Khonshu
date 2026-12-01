@@ -1,0 +1,1 @@
+295 tests, 294 passed, 1 skipped (real Pygame unavailable). Tk tests under Xvfb. Startup control flow and native font calls verified. Windows execution not tested.

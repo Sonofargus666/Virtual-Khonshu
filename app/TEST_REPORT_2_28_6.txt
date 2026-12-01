@@ -1,0 +1,2 @@
+234 tests passed. Xvfb for legacy Tk tests; simulated Pygame panel logic/geometry; actual Windows and Pygame not exercised.
+Binary asset comparison: 77 identical.

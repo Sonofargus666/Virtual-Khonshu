@@ -1,0 +1,7 @@
+# Virtual Khonshu 2.28.28 — Cosmetic Silhouette Fix (beta)
+
+- Idle/AFK: five cloak materials and four staff materials retain the original alpha channel; cloaks also preserve the original face/throat pixels. Accessories and magic effects retain their existing idle behavior, including intentional extensions beyond the silhouette.
+- All existing cloak animation paths: 108 frame-specific masks with face/throat protection, five cloak palettes sampled from the existing idle colors. Coffee Spawn and Scarab Companion use warm-light cloth detection. No original PNG, GIF, ICO or audio file was redrawn or replaced. Unequipping returns the original appearance; frame timings and orientation are unchanged.
+- Scope: phase 1/2 (cloak silhouette and animation propagation) plus idle staff silhouette protection. Animated staff skins, ornament anchors and effect tracking are not yet implemented. Masks remain subject to manual visual approval; automated pixel invariants are not a guarantee of perfect semantic fabric boundaries.
+- Previous private profile, shutdown, Argus metadata, energy and AFK behavior retained. No live save is bundled. Existing local progress is not removed.
+- Extract to a new folder and launch via KHONSHU_2_BASLAT.bat or the included Windows x64 source launcher (installed Python/Pygame/Pillow required). The launcher is not a standalone runtime; standalone and real Windows GUI tests are pending.

@@ -1,0 +1,1 @@
+288 tests passed under Linux/Xvfb. Main/Focus startup control-flow probe used simulated Pygame, not real SDL. 109 media assets byte-identical against 2.28.13. Windows launcher cross-compiled; Windows runtime not tested. Original crash cause unconfirmed.

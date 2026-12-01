@@ -1,0 +1,3 @@
+Source-level verification (Linux): 25/25 Focus/Living tests passed; Python compileall passed.
+Asset comparison against Calm Paperwork Approved: 108/110 identical; only originals/09_Finish.gif and aligned/09_Finish.gif changed. The original new GIF is byte-identical to the approved upload. No live player state included.
+Windows frozen EXE: not built in this environment; run BUILD_STANDALONE.bat on Windows and require both packaged smoke and startup check success.

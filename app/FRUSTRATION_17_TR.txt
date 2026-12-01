@@ -1,0 +1,1 @@
+Khonshu kapaliyken khonshu_lunar_focus.py dosyasini mevcut 2.28.16 ana klasorune kopyalayin ve eskisinin yerine koyun. Sonra normal EXE baslaticisini acin. Bu yama yalnizca Focus animasyon olasiliklarini degistirir.

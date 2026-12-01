@@ -1,0 +1,21 @@
+VIRTUAL KHONSHU 2.20 — THEBES TEMPLE / DESIGN LOCK
+
+LOCKED BACKGROUND SOURCE: THEBES_TEMPLE_LOCKED.png
+SHA256 (source, no regeneration): a782a76121a3bd6ac8fb0ab97929e63279a955ab1021cdfc359b230ec093ee25
+LEFT BANNER: single gold ankh
+RIGHT BANNER: single gold crescent
+FULL MOON: remains
+ANUBIS: both statues remain in original positions, arms at sides
+BACKGROUND CENTER: empty; no Khonshu, no duplicate staff/artifact
+
+APP COURT: approved_court_background.png (466x320 downsample of locked source).
+KHONSHU MAIN SPRITE: khonshu_locked_main.png SHA256 ddd1c83e158e38f9a4a68cbe4224d3bea6405cccd14d1a8f41a8cf5a02381be3
+KHONSHU PET SPRITE: khonshu_locked_pet.png SHA256 36f2981c6193f0ce536fb0ca0cb4e4aec083ee505ebc192daa95ec2ad91862d2
+No sprite, pet, dialogue engine, or icon art was regenerated.
+Main character floats as a single image over the static scene.
+
+SAVE RULE: 2.20 starts fresh on first use with zero DEV/PRAY/etc; same-version restarts keep this version's counts.
+
+VERSION 2.21: Only header updated to thebes_header_221.png. Existing locked scene & character files remain byte-identical.
+
+2.21 FINAL HEADER: gothic window replaced on right by faint Egyptian pyramids/obelisk. No modifications to locked temple or sprites.

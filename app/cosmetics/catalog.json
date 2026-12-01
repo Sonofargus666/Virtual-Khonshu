@@ -1,0 +1,338 @@
+[
+  {
+    "id": "staffblue",
+    "name": "Lapis Lazuli",
+    "category": "staff",
+    "price": 110,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "staffgold",
+    "name": "Solar Amber",
+    "category": "staff",
+    "price": 100,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "silverstaff",
+    "name": "Moonstone Silver",
+    "category": "staff",
+    "price": 125,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "obsidianstaff",
+    "name": "Obsidian Crescent",
+    "category": "staff",
+    "price": 160,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "lapiscloak",
+    "name": "Lapis Mantle",
+    "category": "cloak",
+    "price": 140,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "crimsoncloak",
+    "name": "Crimson Mantle",
+    "category": "cloak",
+    "price": 135,
+    "status": "approved",
+    "shortlisted": true
+  },
+  {
+    "id": "greencloak",
+    "name": "Papyrus Mantle",
+    "category": "cloak",
+    "price": 145,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "obsidiancloak",
+    "name": "Duat Velvet",
+    "category": "cloak",
+    "price": 180,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "silvercloak",
+    "name": "Silver Linen",
+    "category": "cloak",
+    "price": 170,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "feather",
+    "name": "Feather of Ma’at",
+    "category": "adorn",
+    "price": 150,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "scarab",
+    "name": "Scarab Clasp",
+    "category": "adorn",
+    "price": 95,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "amber",
+    "name": "Amber Temple",
+    "category": "temple",
+    "price": 40,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "silver",
+    "name": "Silver Moon",
+    "category": "temple",
+    "price": 60,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "violet",
+    "name": "Amethyst Braziers",
+    "category": "temple",
+    "price": 90,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "lapis",
+    "name": "Lapis Columns",
+    "category": "temple",
+    "price": 120,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "lotus",
+    "name": "Lotus Courtyard",
+    "category": "temple",
+    "price": 160,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "thoth",
+    "name": "Garden of Thoth",
+    "category": "environment",
+    "price": 280,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "ra",
+    "name": "Hall of Ra",
+    "category": "environment",
+    "price": 300,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "horusbg",
+    "name": "Hall of Horus",
+    "category": "environment",
+    "price": 280,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "anubis",
+    "name": "Sanctum of Anubis",
+    "category": "environment",
+    "price": 240,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "maatbg",
+    "name": "Ma’at’s Balanced Chamber & Medjed",
+    "category": "environment",
+    "price": 320,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "original",
+    "name": "Original Temple",
+    "category": "environment",
+    "price": 0,
+    "status": "locked",
+    "shortlisted": false
+  },
+  {
+    "id": "newmoon",
+    "name": "New Moon Veil",
+    "category": "sky",
+    "price": 60,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "waxing",
+    "name": "Waxing Crescent",
+    "category": "sky",
+    "price": 80,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "quarter",
+    "name": "Quarter Moon",
+    "category": "sky",
+    "price": 100,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "full",
+    "name": "Full Moon Light",
+    "category": "sky",
+    "price": 140,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse Copper",
+    "category": "sky",
+    "price": 180,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "sparks",
+    "name": "Lunar Sparks",
+    "category": "effect",
+    "price": 80,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "dust",
+    "name": "Stardust Trail",
+    "category": "effect",
+    "price": 65,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "shadeglow",
+    "name": "Quiet Moonlight",
+    "category": "effect",
+    "price": 130,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "sigil",
+    "name": "Seal of Thoth",
+    "category": "effect",
+    "price": 140,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "impact",
+    "name": "Judgment Sparks",
+    "category": "effect",
+    "price": 180,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "halo",
+    "name": "Crescent Edge",
+    "category": "effect",
+    "price": 85,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "orbit",
+    "name": "Tiny Moon Glints",
+    "category": "effect",
+    "price": 45,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "constellation",
+    "name": "Thebes Constellation",
+    "category": "sky",
+    "price": 220,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "classic",
+    "name": "Classic Papyrus",
+    "category": "papyrus",
+    "price": 35,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "night",
+    "name": "Midnight Papyrus",
+    "category": "papyrus",
+    "price": 55,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "ankh",
+    "name": "Ankh Seal",
+    "category": "papyrus",
+    "price": 70,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "horus",
+    "name": "Eye of Horus",
+    "category": "papyrus",
+    "price": 90,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "ink",
+    "name": "Lapis Ink",
+    "category": "papyrus",
+    "price": 100,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "ash",
+    "name": "Ember Scroll",
+    "category": "papyrus",
+    "price": 150,
+    "status": "approved",
+    "shortlisted": false
+  },
+  {
+    "id": "bubble",
+    "name": "Lapis Speech",
+    "category": "papyrus",
+    "price": 110,
+    "status": "approved",
+    "shortlisted": false
+  }
+]
