@@ -1,0 +1,111 @@
+name: Build Divine Awakening Windows x64
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/khonshu-22830-windows.yml
+      - .github/scripts/check_first_launch.py
+
+permissions:
+  contents: read
+
+concurrency:
+  group: khonshu-v22830-windows
+  cancel-in-progress: false
+
+env:
+  EXE_NAME: Virtual_Khonshu_2_28_30_Windows_x64.exe
+  TAG: v2.28.30-beta
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Build and test the single-file application
+        shell: pwsh
+        run: ./app/build_single_exe_windows.ps1
+      - name: Check the release version, diagnostic reports and first launch
+        shell: pwsh
+        run: |
+          $builds = @(Get-ChildItem -Directory app/single-exe-output)
+          if ($builds.Count -ne 1) { throw 'Expected one build directory.' }
+          $out = $builds[0].FullName
+          $exe = Get-Item -LiteralPath (Join-Path $out "share/$env:EXE_NAME")
+          if ($exe.VersionInfo.ProductVersion -ne '2.28.30') { throw 'Unexpected Windows product version.' }
+          $reports = Join-Path $out 'reports'
+          $smoke = Get-Content -Raw (Join-Path $reports 'khonshu_smoke_test.json') | ConvertFrom-Json
+          $startup = Get-Content -Raw (Join-Path $reports 'khonshu_startup_check.json') | ConvertFrom-Json
+          if (-not $smoke.ok -or -not $startup.ok -or $startup.version -ne '2.28.30' -or $startup.frames -lt 14) {
+            throw 'The packaged application did not pass its startup diagnostics.'
+          }
+          Write-Host "Rendered $($startup.frames) frames. Views: $($startup.views -join ', ')."
+          Write-Host "Runtime checks: $($smoke.checks -join ', ')."
+          python .github/scripts/check_first_launch.py $exe.FullName
+          if ($LASTEXITCODE -ne 0) { throw 'Fresh-profile launch failed.' }
+          New-Item -ItemType Directory -Path deliverable | Out-Null
+          Copy-Item -LiteralPath $exe.FullName -Destination deliverable
+          $hash = (Get-FileHash -LiteralPath $exe.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $env:EXE_NAME" | Set-Content deliverable/SHA256.txt -Encoding ascii
+      - uses: actions/upload-artifact@v6
+        with:
+          name: Virtual-Khonshu-2.28.30-Windows-x64
+          path: deliverable/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  publish:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: Virtual-Khonshu-2.28.30-Windows-x64
+          path: deliverable
+      - name: Publish the tested EXE and checksum with the beta sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: deliverable
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256.txt
+          release="repos/$GITHUB_REPOSITORY/releases/465301080"
+          metadata=$(gh api "$release")
+          jq -e --arg tag "$TAG" '.tag_name == $tag' <<< "$metadata" >/dev/null
+          jq -e 'any(.assets[]; .name == "Virtual_Khonshu_2_28_30_Divine_Awakening_Beta.zip" and .digest == "sha256:cc42dc4e9c8adbbfbd60157f705a8eebe4da331cfcd8aefb608fae8c044d3d77")' <<< "$metadata" >/dev/null
+          if [[ $(jq -r '.draft' <<< "$metadata") == false ]]; then
+            echo 'This beta is already published; keeping its original binaries.'
+            exit 0
+          fi
+          existing_tag=$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/$TAG" --jq '.[].ref')
+          if [[ -n "$existing_tag" ]]; then
+            test "$(gh api "repos/$GITHUB_REPOSITORY/commits/$TAG" --jq '.sha')" = "$GITHUB_SHA"
+          fi
+          upload_url=$(jq -r '.upload_url | split("{")[0]' <<< "$metadata")
+          for file in "$EXE_NAME" SHA256.txt; do
+            digest="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            existing=$(jq -r --arg file "$file" '.assets[] | select(.name == $file) | .digest' <<< "$metadata")
+            if [[ -n "$existing" ]]; then
+              test "$existing" = "$digest"
+            else
+              curl --fail-with-body --silent --show-error \
+                -H "Authorization: Bearer $GH_TOKEN" -H 'Content-Type: application/octet-stream' \
+                --data-binary "@$file" "$upload_url?name=$file" | jq -e --arg digest "$digest" '.state == "uploaded" and .digest == $digest'
+            fi
+          done
+          gh api --method PATCH "$release" -F draft=false -F prerelease=true -f target_commitish="$GITHUB_SHA" --jq '.html_url'
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/$TAG" --jq '.sha')" = "$GITHUB_SHA"
